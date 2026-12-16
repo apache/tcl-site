@@ -16,10 +16,22 @@
         <div id="body">
             <div id="content">
                 <h2>Apache Rivet Release Notes</h2>
-                <p>Apache Rivet current stable version is <span>3.3.1</span>
+                <p>Apache Rivet current stable version is <span>3.3.2</span>
 </p>
 
 <dl>
+    <dt>Rivet 3.3.2 release notes</dt>
+    <dd>
+        <p>
+            <h4>Rivet 3.3.2</h4>
+            <ul>
+                <li>Fix null pointer dereferencing in multipart/form-data that might crash a child process</li>
+                <li>Set the max upload default size as 16MiB. The default configuration allowed a large Content-Length
+                        header value to cause memory depletion</li>
+                <li>Fixed problem in DIO formatters that could be exploited for SQL injection</li>
+            </ul>
+        </p>
+    </dd>
     <dt>Rivet 3.3.1 release notes</dt>
     <dd>
         <p>
@@ -454,7 +466,7 @@
 
 
                 <div class="contentbottom">
-                    <div id="last_modified">Last Modified: 30-08-2026 20:03:19 UTC</div>
+                    <div id="last_modified">Last Modified: 30-08-2026 18:41:42 UTC</div>
                 </div>
             </div>
 
